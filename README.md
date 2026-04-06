@@ -1,17 +1,8 @@
-# Data-Pipeline-Project
-Projeto de pipeline de dados com extração, transformação, carga e exposição via API.
+# Data Pipeline Project
 
-## Tecnologias
-- Python
-- Pandas
-- SQLite
-- Flask
+Este projeto implementa processos ETL (Extract, Transform, Load) para processamento de dados.
 
-## Funcionalidades
-- ETL de dados via API
-- Armazenamento em banco de dados
-- API REST para consulta
+## Estrutura
 
-## Como rodar
-pip install -r requirements.txt
-python api/app.py
+- `etl/`: Contém os scripts ETL
+  - `extract.py`: Função para extração de dados da API JSONPlaceholder
